@@ -15,7 +15,7 @@ body {
 }
 
 .container {
-    width: 800px;
+    width: 900px;
     max-width: 95%;
     background: #1a1a1a;
     border-radius: 20px;
@@ -43,32 +43,18 @@ h1 {
 }
 
 button {
-    padding: 18px;
-    font-size: 1.2rem;
+    padding: 12px 20px;
     border: none;
-    border-radius: 12px;
+    border-radius: 8px;
+    font-size: 16px;
     cursor: pointer;
-    transition: 0.3s;
-    font-weight: bold;
+    transition: 0.3s ease;
+    color: white;
 }
 
-#rock {
-    background: #e84118;
-}
-
-#paper {
-    background: #00a8ff;
-}
-
-#scissors {
-    background: #fbc531;
-    color: black;
-}
-
-#ca {
-    background: #9c88ff;
-    margin-top: 10px;
-}
+#rock { background: #e84118; }
+#paper { background: #00a8ff; }
+#scissors { background: #fbc531; color: black; }
 
 button:hover {
     transform: translateX(8px);
@@ -80,29 +66,42 @@ button:hover {
     background: #2f3640;
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    gap: 25px;
-    font-size: 1.3rem;
+    justify-content: flex-start;
 }
 
-.result h2 {
+.result table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.result thead {
+    background: #353b48;
+}
+
+.result th,
+.result td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #444;
+}
+
+.result th {
+    font-weight: 600;
+    color: #f5f6fa;
+}
+
+.result tbody tr:hover {
     background: rgba(255,255,255,0.05);
-    padding: 15px;
-    border-radius: 10px;
 }
 
 .winner-text {
-    font-size: 2rem;
-    text-align: center;
-    margin-top: 10px;
-    color: #2ed573;
-    animation: blink 1s infinite alternate;
+    font-weight: bold;
 }
 
-@keyframes blink {
-    from { opacity: 0.5; }
-    to { opacity: 1; }
-}
+.win { color: #2ed573; }
+.lose { color: #ff4757; }
+.draw { color: #ffa502; }
 
 @media (max-width: 700px) {
     .container {

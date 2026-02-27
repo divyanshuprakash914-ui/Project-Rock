@@ -13,14 +13,26 @@
             <button id="rock">Rock</button>
             <button id="paper">Paper</button>
             <button id="scissors">Scissors</button>
-            <button id="ca">Computer Answer</button>
         </div>
+        <!-- Hidden elements required for existing JS -->
+        <span id="human" style="display:none;"></span>
+        <span id="resultText" style="display:none;"></span>
+        <span id="final" style="display:none;"></span>
         <div class="result">
-            <h2>Your Choice: <span id="human">-</span></h2>
-            <h2>Computer: <span id="resultText">-</span></h2>
-            <h1 id="final" class="winner-text"></h1>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Your Choice</th>
+                        <th>Computer Choice</th>
+                        <th>Result</th>
+                    </tr>
+                </thead>
+                <tbody id="history">
+                </tbody>
+            </table>
         </div>
     </div>
+    <button id="ca" style="display:none;"></button>
     <script src="script.js"></script>
 </body>
 </html>
